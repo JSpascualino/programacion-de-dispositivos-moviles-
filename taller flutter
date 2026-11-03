@@ -1,0 +1,49 @@
+1. Nombre del Proyecto
+
+Ethereal
+
+2. Público Objetivo (Target)
+
+Estudiantes de la Institución Universitaria Pascual Bravo orientados al desarrollo personal, la gestión del tiempo y la creación de un nuevo estilo de vida mediante la estructuración de hábitos.
+
+3. Planteamiento del Problema
+
+Existe una alta tasa de abandono cuando las personas intentan implementar cambios en su estilo de vida. Los usuarios suelen enfrentar dos barreras principales: la falta de una guía clara sobre cómo iniciar y la dificultad para mantener la adherencia (constancia) a largo plazo, lo que genera frustración y la deserción de nuevos proyectos personales.
+
+4. Propuesta de Solución
+
+Desarrollo de una aplicación móvil enfocada en la gestión de hábitos y habilidades, escalable desde microtareas diarias hasta rutinas de alta disciplina. Para garantizar la retención del usuario y fomentar la constancia, el sistema implementará mecánicas de gamificación (sistema de recompensas y refuerzo positivo) que estimularán al usuario al mantener rachas de cumplimiento.
+
+5. Requisitos Funcionales Principales (MVP)
+
+Módulo de Autenticación: Registro de nuevos usuarios y Login (inicio de sesión).
+
+Módulo de Gestión de Hábitos: Creación y configuración de nuevos hábitos.
+
+6. Flujo Principal de Usuario (User Journey)
+
+Pantalla de Bienvenida (Landing/Auth) → Registro / Inicio de sesión → Pantalla Principal (Dashboard vacío) → Tutorial de Onboarding (flujo guiado) → Pantalla Principal (Dashboard activo).
+
+7. Modelo de Datos Preliminar
+
+Entidad Usuario: Nombres, Apellidos, Username (alias), Correo electrónico, Edad.
+
+Entidad Habito: Nombre del hábito, Contador de ejecuciones (frecuencia completada), Fecha de inicio (Timestamp).
+
+Entidad Gamificacion (Recompensas): Sistema de puntos, Balance actual de puntos del usuario.
+
+8. Interfaz de Usuario (UI), Experiencia (UX) y Uso de Canvas
+
+Interacciones Táctiles y Canvas: Implementación de gestos avanzados utilizando CustomPaint y detectores de gestos (Drag & Drop para mover bloques de hábitos, Pinch-to-zoom para reorganizar vistas).
+
+Feedback Visual y Animaciones: Efectos de partículas/animaciones en el Canvas disparados por eventos específicos (completar un hábito, recibir puntos, alcanzar hitos de tiempo).
+
+Sistemas de Retención: Implementación de un sistema de rachas (Streaks) y tablas de clasificación (Leaderboards) para fomentar la competitividad sana.
+
+Sistema de Diseño y Tematización:
+
+Tema Base: Color primario lila (aplicado a bloques interactivos y acentos) con soporte nativo para Modo Claro (fondo blanco) y Modo Oscuro.
+
+Personalización Futura: Arquitectura de UI flexible que permitirá al usuario modificar la paleta de colores del entorno (similar a la personalización de Opera GX).
+
+Categorización (Pendiente de definir): Asignación de paletas de colores dinámicas dependientes de la categoría o área del hábito a realizar.
